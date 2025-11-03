@@ -1,19 +1,25 @@
-# [MUSIC_TITLE_HERE] | (Holloway) Chew, Kean Ho's Soundtracks
+# Serene Frequencies 2.5 | (Holloway) Chew, Kean Ho's Soundtracks
 
 [![chewkeanho-soundtracks](Thumbnails/video-thumbnail.jpg)](#)
 
-[MARKETING DESCRIPTION HERE]
+Gonna love this peaceful and calming track among all others. Let's make another
+variant.
 
 ```
-#electronicmusic #soundtrack
+#electronicmusic #soundtrack #chillwave #instrumental #ambient
 
-DO a $(stat TO/FILE) and then remove unnecessary filesystem info HERE
+  File: Audios/Serene-Frequencies-2-point-5.mp3
+  Size: 5916672         Blocks: 11560      IO Block: 4096   regular file
+Access: 2025-11-03 07:32:37.302844184 +0800
+Modify: 2025-11-03 07:32:42.674867761 +0800
+Change: 2025-11-03 07:32:42.674867761 +0800
+ Birth: 2025-07-20 11:53:29.826213391 +0800
 
-On Published Date: YYYY-MM-DD
-On YouTube since : YYYY-MM-DD
+On Published Date: 2025-05-03
+On YouTube since : 2025-07-19
 ```
 
-[YouTube](#)
+[YouTube](https://www.youtube.com/watch?v=z4QTij3yLJk)
 
 * [Agreed GIMP License](.internals/terms-of-services/GimpORG_License.pdf)
 * [Agreed GIMP Privacy Policy](.internals/privacy-policy/GimpORG-Privacy-Policy.pdf)
@@ -22,10 +28,10 @@ On YouTube since : YYYY-MM-DD
 * [Agreed (Holloway) Chew, Kean Ho's Upscaler License](.internals/terms-of-services/Upscaler_LICENSE.txt)
 * [Agreed Perchance.org Terms of Service](.internals/terms-of-services/PerchanceORG_Terms-of-Service.pdf)
 * [Agreed Perchance.org Privacy Policy](.internals/privacy-policy/PerchanceORG-Privacy-Policy.pdf)
-* [Agreed OBS License](.internals/terms-of-services/OBS_LICENSE.txt)
-* [Agreed OBS Waveform License](.internals/terms-of-services/OBS_Waveform_LICENSE.txt)
 * [Agreed UDIO Terms of Service](.internals/terms-of-services/Udio-Terms-of-Service.pdf)
 * [Agreed UDIO Privacy Policy](.internals/privacy-policy/Udio-Privacy-Policy.pdf)
+* [Agreed Vizzy Terms of Service](.internals/terms-of-services/Vizzy-Terms-of-Service.pdf)
+* [Agreed Vizzy Privacy Policy](.internals/privacy-policy/Vizzy-Privacy-Policy.pdf)
 
 
 
@@ -46,9 +52,9 @@ follows:
 
 ```
 --------------------------------------------------------------------------------
-Title  : [MUSIC_TITLE_HERE]
+Title  : Serene Frequencies 2.5
 Artist : (Holloway) Chew, Kean Ho + UDIO
-SKU    : chewkeanho-soundtracks-[SKU_HERE]
+SKU    : chewkeanho-soundtracks-serene-frequencies-2p5
 License: (Holloway) Chew, Kean Ho's Proprietary License
 Procure: Coming Soon
 --------------------------------------------------------------------------------
